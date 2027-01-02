@@ -6,7 +6,7 @@
   "engines": {
     "node": "^22.13.0 || ^24.0.0 || >=26.0.0"
   },
-  "packageManager": "pnpm@11.28.6+sha512.55d90390c3b39042f1505a2697789f0256c6d95bb28bdd7cb731af1887c9f2629ef581acb9f4e4ec772024c8203c2aed22a03299b97103fdcf32668e905d0024",
+  "packageManager": "pnpm@11.29.1+sha512.c13adfdbf6ba9addb9714ca4dc9538819d49c16ed3f142ff1d509c259df825378f6884aa6c673b0c67ded5d08e7ca5e052393a4d638f72ef3981472989836c73",
   "scripts": {
     "build": "pnpm -r --if-present build",
     "test": "pnpm -r --if-present test",
@@ -47,7 +47,7 @@
   },
   "homepage": "https://github.com/Qbit-Org/qbit-rpc#readme",
   "devDependencies": {
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "typedoc": "0.28.20",
     "types-node-floor": "npm:@types/node@22.0.0",
     "typescript": "^5.9.3",
